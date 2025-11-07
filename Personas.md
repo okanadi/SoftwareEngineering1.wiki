@@ -1,11 +1,10 @@
-### Personas & Szenarien:
+# Personas & Szenarien:
 
 Hier finden Sie die detaillierten Personas und die zugehörigen Nutzungsszenarien, die als Grundlage für die Anforderungsdefinition dienen.
 
 ---
 
-<details>
-<summary><b>Persona 1: Handwerker – Christian Evertz</b></summary>
+## Persona 1: Handwerker – Christian Evertz
 
 Christian Evertz ist 33 Jahre alt und arbeitet seit sieben Jahren als angestellter Allround-Handwerker bei Smart Builders. Er ist zuverlässig, handwerklich geschickt und stolz auf seine Arbeit. Sein Arbeitsalltag ist anspruchsvoll, und die Baustellenorganisation nimmt ihn voll ein.
 
@@ -53,8 +52,7 @@ Christian atmet erleichtert auf. Alles erledigt, niemanden telefonisch hinterher
 
 ---
 
-<details>
-<summary><b>Persona 2: Kunde – Andreas Terlinde</b></summary>
+## Persona 2: Kunde – Andreas Terlinde
 
 Andreas Terlinde ist 51 Jahre alt und CEO eines großen, international tätigen Maschinenbauunternehmens. Seine Tage sind geprägt von Vorstandsrunden, Strategieentscheidungen und vielen Terminen. Zeit ist sein knappstes Gut, und er legt großen Wert auf klare Strukturen sowie effiziente Kommunikation. Seit einigen Monaten baut er eine seiner Immobilien um und hat Smart Builders als Generalunternehmer beauftragt.
 
