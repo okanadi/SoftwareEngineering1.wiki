@@ -1,5 +1,3 @@
-## ⚙️ Funktionale Anforderungen
-
 ### 1. Fortschritt erfassen
 Das System muss es Handwerkern ermöglichen, den Fortschritt eines Projektschritts direkt zu erfassen.  
 Dabei kann der Status aktualisiert, mindestens ein Foto hochgeladen und optional eine kurze Notiz ergänzt werden.
