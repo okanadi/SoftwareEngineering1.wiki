@@ -26,7 +26,7 @@ Christian Evertz ist 33 Jahre alt und arbeitet seit sieben Jahren als angestellt
 <br>
 
 <details>
-<summary><b>Szenario für Christian Evertz</b></summary>
+***<summary><b>Szenario für Christian Evertz</b></summary>
 
 Es ist Mittwochmittag, kurz nach zwölf. Christian steht in einem halbfertigen Wohnzimmer, Werkzeug noch in der Hand. Der Vormittag lief gut, die Trockenbauarbeiten gehen zügig voran. Doch als er die letzte Wand vorbereiten will, fällt ihm ein Problem auf: Eine Stelle im Mauerwerk ist feucht. Hier kann er nicht einfach weitermachen - das würde später Schimmel verursachen.
 
