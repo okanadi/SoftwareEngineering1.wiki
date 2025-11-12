@@ -1,6 +1,6 @@
-# Technologieauswahl: Svelte + Vite
+# frontend: Svelte + Vite
 ## Svelte:
-kompiliert zu reinem JavaScript → kein Virtual DOM, höhere Performance /n
+kompiliert zu reinem /n JavaScript → kein Virtual DOM, höhere Performance 
 kleine Bundle-Größe → schnelle Ladezeiten, optimal für leichtgewichtige Web-App
 einfache Syntax (HTML, CSS, JS in einer Datei) → geringe Lernkurve, übersichtlicher Code
 keine externen State-Management-Bibliotheken nötig → weniger Abhängigkeiten
