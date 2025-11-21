@@ -17,3 +17,13 @@ Svelte: deutlich leichter, schneller, weniger Overhead
 ## Fazit:
 Ideal für kleine bis mittlere, performante Web-Apps
 Wartungsarm, schnell aufgesetzt, minimalistisch und effizient
+
+
+# backend: 
+
+typescript, kein seperates
+
+# database:
+
+
+
