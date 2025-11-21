@@ -20,7 +20,6 @@ Wartungsarm, schnell aufgesetzt, minimalistisch und effizient
 
 
 # backend: 
-
 typescript durch frontend
 
 # database:
