@@ -92,12 +92,6 @@ Das System muss eine Historie bereitstellen, in der alle Änderungen an einem Pr
 
 ---
 
-### 17. Mehrsprachige Oberfläche
-Das System soll optional eine mehrsprachige Benutzeroberfläche anbieten (z. B. Deutsch und Englisch),  
-um auch internationale Projekte zu unterstützen.
-
----
-
 ### 18. Fortschrittsanzeige als Prozentbalken
 Das System muss den Projektfortschritt visuell darstellen, z. B. als Fortschrittsbalken oder Kreisdiagramm.
 
