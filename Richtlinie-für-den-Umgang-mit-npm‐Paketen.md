@@ -7,7 +7,7 @@ Sie soll einen einheitlichen, sicheren und nachvollziehbaren Einsatz von Abhäng
 
 ## 1. Allgemeine Grundsätze
 
-- Im Projekt wird **ausschließlich npm** als Paketmanager verwendet.
+- Im Frontend wird **ausschließlich npm** als Paketmanager verwendet.
 - Das Projekt ist als `private` gekennzeichnet und wird **nicht** auf npm veröffentlicht.
 - Änderungen an Abhängigkeiten (package.json / package-lock.json) erfolgen **nur über Pull Requests**.
 - Die CI-Pipeline (GitHub Actions) prüft jede Änderung auf:
