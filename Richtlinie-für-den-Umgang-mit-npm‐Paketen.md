@@ -53,7 +53,7 @@ Folgende Kriterien sollen geprüft werden:
   - Kein schweres Framework für ein kleines Problem.
   - Wenn einfache Standardlösungen möglich sind, werden sie bevorzugt.
 - **Projektpassung**
-  - Das Paket muss zum Tech-Stack passen (SvelteKit, Vite, TypeScript, Tailwind).
+  - Das Paket muss zum Tech-Stack passen (SvelteKit,...).
   - Doppelte Funktionalität vermeiden (nicht 3 verschiedene HTTP-Libraries etc.).
 
 Neue Pakete werden nur nach kurzer Team-Abstimmung (Issue, PR-Kommentar oder kurzer Hinweis im Meeting) eingebunden.
