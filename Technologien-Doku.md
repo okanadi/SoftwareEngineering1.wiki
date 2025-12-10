@@ -63,6 +63,22 @@ SvelteKit deckt Routing, SSR und API out-of-the-box ab – ohne externe Tools
 Fazit
 Svelte + SvelteKit bieten ein modernes, hocheffizientes Frontend-Ökosystem, das sich ideal für performante Web-Apps eignet. Die Kombination aus kompiliertem Output, nativer Reaktivität, minimalem Overhead und integrierten Full-Stack-Features macht es zu einer der leichtgewichtigsten und zugleich leistungsfähigsten Lösungen im aktuellen JavaScript-Ökosystem.
 
+# ✅ Warum SvelteKit + Go sinnvoll ist
+## SvelteKit als "Frontend-App + Routing-Framework"
+## SvelteKit bietet dir:
+Dateibasiertes Routing
+SSR (Server-Side Rendering) falls du es brauchst
+Prefetching / Navigationslogik
+Form-Handling
+Adapter zum Bauen statischer Seiten oder hybrider Apps
+Keine Config-Hölle → „batteries included“
+## Du nutzt dann Go für:
+API (REST / GraphQL)
+Auth
+Datenbank
+Business-Logik
+## Frontend und Backend sind sauber getrennt.
+
 # backend-möglichkeiten: Vergleich Python vs. Go
 
 ## Python (mit FastAPI):
